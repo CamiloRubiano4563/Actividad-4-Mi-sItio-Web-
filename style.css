@@ -1,0 +1,42 @@
+/* Hoja de estilos principal para la web temática */
+body {
+    background-color: #2b1b54;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #d1a7d8;
+    color: #2b1b54;
+    padding: 20px;
+}
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+#foto-destacada {
+    margin: 20px 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #d1a7d8;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+footer {
+    background-color: #1a103c;
+    padding: 15px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.autor {
+    font-size: 0.9em;
+    font-style: italic;
+    margin-top: 10px;
+}
